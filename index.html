@@ -11,7 +11,7 @@
     class="skip-link">
         Skip to main content
     </a>
-<header id="home">
+<header>
     <h1>Apparel and Textiles</h1>
     <button class="menu-toggle" 
     id="menu-toggle" 
@@ -22,22 +22,28 @@
 </button>
 
 <nav id="main-nav" aria-label="main navigation">
-    <a href="#home">Home</a>
-    <a href="#collection">Collection</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact</a>
+<a href="#home" data-page="home">Home</a>
+<a href="#collection" data-page="collection">Collection</a>
+<a href="#about" data-page="about">About Us</a>
+<a href="#contact" data-page="contact">Contact</a>
 </nav>
     </header>
 
-    <main id="main-content">
-        <section class="hero">
+    <main id="main-content" tabindex="-1">
+        <div id="error-message" role="alert" hidden>
+    Page not found. Please select a valid page.
+</div>
+        <section class="hero route-page"
+        id="home"
+        data-page="home">
             <h2>Style that speaks for you</h2>
             <button id="explore-btn">
                 Explore Collection
             </button>
         </section>
-        <section class="collection"
-        id="collection">
+        <section class="collection route-page"
+        id="collection"
+        data-page="collection">
             <h2 class="collection-title">Our Collection</h2>
            <div class="filter-buttons">
     <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
@@ -83,8 +89,9 @@
 
 </div>
         </section>
-        <section class="benefits"
-        id="about">
+        <section class="benefits route-page"
+        id="about"
+        data-page="about">
     <h2>Why Choose Us?</h2>
 
     <div class="benefit-container">
@@ -105,7 +112,9 @@
     </div>
 </section>
     </main>
-    <footer id="contact">
+    <footer id="contact"
+        class="route-page"
+        data-page="contact">
     <p>&copy; 2026 Apparel and Textiles. All rights reserved.</p>
     <p>Designed by Lisha Ghosh</p>
 </footer>
