@@ -341,3 +341,29 @@ button:focus-visible {
 .skip-link:focus {
     top: 10px;
 }
+/* Week 5: SPA Routing */
+
+.route-page {
+    display: none;
+}
+
+.route-page.active {
+    display: block;
+}
+/* Week 5: SPA Page Transition */
+
+.route-page.active {
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
